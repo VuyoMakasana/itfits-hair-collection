@@ -17,7 +17,7 @@ window.ITFITS_CONFIG = {
 
   /* Public address of the live website, e.g. "https://itfits.co.za".
      When set, every WhatsApp order message includes a link to the product. */
-  siteUrl: "",
+  siteUrl: "https://itfits-hair-collection.vercel.app",
 
   /* Social links — full URLs. Leave "" to hide a link. */
   instagram: "",
